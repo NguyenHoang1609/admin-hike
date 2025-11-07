@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyAndroidApp</string>
+    <string name="hello_text">Hello Android!</string>
+    <string name="button_text">Click Me</string>
+</resources>
+
